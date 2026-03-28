@@ -1,0 +1,19 @@
+{
+    "python.analysis.extraPaths": [
+        "."
+    ],
+    "python.autoComplete.extraPaths": [
+        "."
+    ],
+    "python.envFile": "${workspaceFolder}/.env",
+    "python.analysis.typeCheckingMode": "off",
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingImports": "none",
+        "reportMissingModuleSource": "none",
+        "reportAttributeAccessIssue": "none",
+        "reportOptionalMemberAccess": "none",
+        "reportGeneralTypeIssues": "none"
+    },
+    "pyre.enableTypeChecking": false,
+    "pyre-check.enableTypeChecking": false
+}
